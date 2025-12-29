@@ -1,0 +1,6 @@
+@CodeRunner_HostAddress = http://localhost:5079
+
+GET {{CodeRunner_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
